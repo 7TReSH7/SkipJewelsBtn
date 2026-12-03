@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Skip Jewels Quick Button
+## Notes: Кнопка для переключения пропуска аксессуаров
+## Author: You
+## Version: 1.0
+
+SkipJewelsBtn.lua
